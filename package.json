@@ -1,0 +1,20 @@
+{
+  "name": "murigu",
+  "version": "1.0.0",
+  "description": "hellow",
+  "homepage": "https://github.com/royngatia80-droid/MURIGUS#readme",
+  "bugs": {
+    "url": "https://github.com/royngatia80-droid/MURIGUS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/royngatia80-droid/MURIGUS.git"
+  },
+  "license": "ISC",
+  "author": "ElJefe",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
